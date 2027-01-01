@@ -1,0 +1,8 @@
+{
+  "name": "langues",
+  "version": "0.1.0",
+  "description": "Apprenez plusieurs langues en parallèle : leçons courtes de 15 minutes, révision espacée du vocabulaire, conversation, automatismes et bilan de progression. Explications en français, suivi dans des fichiers texte locaux.",
+  "author": {
+    "name": "DonTav"
+  }
+}
