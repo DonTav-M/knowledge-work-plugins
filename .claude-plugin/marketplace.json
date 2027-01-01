@@ -28,7 +28,7 @@
       "name": "langues",
       "displayName": "Langues",
       "source": "./langues",
-      "description": "Apprenez plusieurs langues en parallèle : leçons courtes de 15 minutes, révision espacée du vocabulaire et bilan de progression. Explications en français, suivi dans des fichiers texte locaux."
+      "description": "Apprenez plusieurs langues en parallèle : leçons courtes de 15 minutes, révision espacée du vocabulaire, conversation, automatismes et bilan de progression. Explications en français, suivi dans des fichiers texte locaux."
     },
     {
       "name": "enterprise-search",

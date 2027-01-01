@@ -15,6 +15,8 @@ claude plugin install langues@knowledge-work-plugins
 |---|---|---|
 | `lecon-courte` | Une leçon interactive sur un seul thème | « Une leçon d'italien » |
 | `revision-vocabulaire` | Une interrogation sur les mots à revoir ce jour-là | « Interroge-moi en allemand » |
+| `conversation` | Un jeu de rôle à votre niveau, par écrit ou en vocal | « Joue le serveur dans un café italien » |
+| `automatismes` | Des séries de phrases courtes pour ancrer une structure | « Entraîne-moi aux verbes en allemand » |
 | `bilan-progression` | L'avancement par langue et la prochaine étape | « Où j'en suis en arabe ? » |
 
 ## Révision espacée

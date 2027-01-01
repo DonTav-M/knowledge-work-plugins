@@ -1,6 +1,6 @@
 # Format du carnet
 
-Les trois skills lisent et écrivent le même carnet. Respecter ce format à la lettre.
+Les cinq skills lisent et écrivent le même carnet. Respecter ce format à la lettre.
 
 ## Emplacement
 
@@ -59,7 +59,7 @@ Les lignes des tableaux sont des exemples : créer un nouveau carnet avec les en
 - **Objectifs** : cases à cocher. Ne cocher un objectif que si une leçon l'a montré, en le disant à la personne.
 - **Mots à revoir** : un mot par ligne, sans doublon. Noms avec leur article ; en allemand, ajouter le pluriel (`das Haus, die Häuser`). En arabe, écrire le mot avec ses voyelles brèves et sa prononciation en lettres latines.
 - **Erreurs fréquentes** : y noter les erreurs qui reviennent ou qui gênent la compréhension, pas chaque faute de frappe.
-- **Leçons faites** : une ligne par séance, ajoutée à la fin.
+- **Leçons faites** : une ligne par séance, ajoutée à la fin. « Séance » vaut leçon, révision, conversation ou automatismes.
 - **Prochaine leçon** : la première puce est le prochain thème.
 - **Profil, arabe** : ajouter `- Lettres vues : aucune`, puis la liste des lettres apprises.
 

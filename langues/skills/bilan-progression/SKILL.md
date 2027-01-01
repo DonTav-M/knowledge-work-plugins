@@ -24,7 +24,7 @@ Commencer par une phrase qui dit l'essentiel, puis un tableau :
 | Langue | Leçons | Mots vus | Mots acquis | À revoir aujourd'hui | Dernière séance |
 |---|---|---|---|---|---|
 
-- **Leçons** : lignes « leçon » de « Leçons faites », sans les révisions.
+- **Leçons** : lignes « leçon » de « Leçons faites », sans les autres séances.
 - **Mots vus** : palier 1 ou plus. Ne pas compter le palier 0.
 - **Mots acquis** : palier 5.
 - **À revoir aujourd'hui** : date du jour ou passée.
