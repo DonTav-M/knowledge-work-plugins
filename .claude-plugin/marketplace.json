@@ -25,6 +25,12 @@
       "description": "Manage tasks, plan your day, and build up memory of important context about your work. Syncs with your calendar, email, and chat to keep everything organized and on track."
     },
     {
+      "name": "langues",
+      "displayName": "Langues",
+      "source": "./langues",
+      "description": "Apprenez plusieurs langues en parallèle : leçons courtes de 15 minutes, révision espacée du vocabulaire et bilan de progression. Explications en français, suivi dans des fichiers texte locaux."
+    },
+    {
       "name": "enterprise-search",
       "displayName": "Enterprise Search",
       "source": "./enterprise-search",
